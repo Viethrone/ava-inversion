@@ -28,8 +28,7 @@ from .loss import VBELBOLoss
 from .model import VAR_CLAMP_MIN, build_model
 
 # ================================================================ 训练配方
-# 三项取值都由 code/geovb2/ 的独立实验确定（每项在 3 个种子上单独验证），
-# 详见 geovb2/EXPERIMENTS.md 的「增益来源链」与「回写记录」。
+# 三项取值都由独立消融实验确定（每项在 3 个种子上单独验证）。
 #: 学习率。全项目其余深度方法统一用 ``dl_defaults.DEFAULT_LR = 3e-4``，
 #: 本方法此前是唯一用 1e-4 的；对齐后 R² +0.003（vp）、+0.006（rho）。
 LR = 3e-4

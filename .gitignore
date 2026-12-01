@@ -14,7 +14,6 @@ venv/
 # 训练产物（元数据 .meta.json / .prior.json 要保留，故不整目录忽略）
 outputs/**/figures/
 outputs/**/*.npz
-outputs/lab/
 
 # 临时文件
 *.log

@@ -15,7 +15,6 @@
 ava-inversion/
 ├── code/
 │   ├── inverse/     反演方法（11 个，训练/评估双模式）+ 统一协议
-│   ├── geovb2/      主方法 Geo-VBMILE 的独立优化实验区（v2）
 │   ├── forward/     正演（深度域，精确 Zoeppritz / 可微 Aki–Richards）
 │   └── preprocess/  数据预处理（地质模型 → 实验数据集）
 ├── data/exp_s30/    实验数据集（已随仓发布）
@@ -101,9 +100,8 @@ python -m inverse.methods.geovbmile.run_train --exp exp_s30 --seed 2024
 Geo-VBMILE 的 1σ 覆盖 0.83 对理论 0.683、σ 的空间指示性 ρ≈0.45；DeepEns 的 2–3σ
 覆盖偏窄），不做粉饰。
 
-`code/geovb2/` 是主方法的**独立优化实验区**：配方消融与增益来源在这里单独验证，
-验证通过的取值才回写到 `inverse/methods/geovbmile/`。它写到 `outputs/lab/geovb2/`，
-与主干的 `outputs/experiments/` 物理隔离，两者不会互相覆盖。
+主方法 Geo-VBMILE 的配方由独立消融实验确定，验证通过的取值才回写到
+`inverse/methods/geovbmile/`，因此基线目录里的数字始终对应同一套配方。
 
 ## 产物与可复现性
 

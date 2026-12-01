@@ -962,7 +962,7 @@ OUT_CHANNELS = 3        # vp / vs / rho
 SEISMIC_CHANNELS = 6
 LOW_FREQ_CHANNELS = 3
 NUM_EXPERTS = 3
-#: 编码器基础宽度。16 -> 24（2026-11-27，见 train.py 的配方说明与 geovb2/README.md）：
+#: 编码器基础宽度。16 -> 24（2026-11-27，见 train.py 的配方说明）：
 #: 3 种子均值 R² +0.0025。定义在此处使**训练与评估共用同一默认值**，否则评估端
 #: 会按旧默认 16 重建网络，与权重形状不符。
 BASE_CHANNELS = 24
