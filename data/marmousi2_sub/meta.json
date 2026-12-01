@@ -1,0 +1,44 @@
+{
+  "name": "marmousi2_sub",
+  "source": "marmousi2/marmousi.npz",
+  "preset": "default",
+  "shape": [
+    1220,
+    1361
+  ],
+  "axis": "depth",
+  "dz": 2.5,
+  "dx": 12.5,
+  "trim_water": true,
+  "water_cut_samples": 361,
+  "water_cut_m": 451.25,
+  "z_step": 2,
+  "x_step": 10,
+  "angles": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "wavelet": {
+    "kind": "ricker_depth",
+    "f0_hz": 20.0,
+    "dz_m": 2.5,
+    "half_width": 90,
+    "length": 181,
+    "oscillation_m": 57.5,
+    "wavelength_m": 115.0,
+    "f_eff_hz": 26.08695652173913,
+    "velocity_used": 3000.0,
+    "note": "父数据集按 z_step=2 抽稀，子波同步降采样"
+  },
+  "water_fraction": 0.0,
+  "keys": [
+    "vp",
+    "vs",
+    "den",
+    "syn"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "identity": {
+    "exp": "exp_s30",
+    "dataset_family": "marmousi2",
+    "sub_dataset": "marmousi2_sub",
+    "lowfreq_dataset": "marmousi2_lowf_s30",
+    "fingerprint": "a26e3ed98d4576ce"
+  },
+  "code": {
+    "commit": "60f32f1",
+    "dirty": true,
+    "dirty_files": 9
+  },
+  "created": "2026-11-21T21:50:18",
+  "arrays": {
+    "seismic": {
+      "shape": [
+        6,
+        1220,
+        1361
+      ],
+      "dtype": "float32",
+      "mean": -1.8076937724487152e-09,
+      "std": 1.0000003576278687,
+      "min": -3.0128297805786133,
+      "max": 3.2122786045074463,
+      "sha256": "4361dc59f5455a52cf077aea96f44d2f665e5ce85a26cb8fda5d55837929b0df"
+    },
+    "target": {
+      "shape": [
+        3,
+        1220,
+        1361
+      ],
+      "dtype": "float32",
+      "mean": 8.265843831622988e-08,
+      "std": 1.0000004768371582,
+      "min": -3.719808340072632,
+      "max": 2.2899904251098633,
+      "sha256": "2a2387a6b0929bda0619b8930833f62662cee148640329f7ca3974be7ce04b6e"
+    },
+    "target_low": {
+      "shape": [
+        3,
+        1220,
+        1361
+      ],
+      "dtype": "float32",
+      "mean": -0.0011506348382681608,
+      "std": 0.9070315957069397,
+      "min": -1.5522794723510742,
+      "max": 1.788948655128479,
+      "sha256": "c6c830bbfc5e194682b8c5df24b02ba0a13b40c90c809c2d11a49d592fac854a"
+    }
+  },
+  "lowfreq": {
+    "dataset": "marmousi2_lowf_s30",
+    "sigma_samples": 30.0,
+    "method": "gaussian lowpass, mode=nearest, truncate=4 （见 preprocess/make_lowfreq.py）",
+    "normalized_by": "target 的 mean/std（与 target 同一归一化空间）",
+    "per_param_phys": {
+      "vp": {
+        "low_min": 1546.2341660109014,
+        "low_max": 4499.453656403573,
+        "residual_std": 299.4882223011715,
+        "residual_max": 1469.4079793070941
+      },
+      "vs": {
+        "low_min": 323.60889740561834,
+        "low_max": 2599.578894061444,
+        "residual_std": 230.50413461131197,
+        "residual_max": 1107.132156577638
+      },
+      "rho": {
+        "low_min": 1.964009874186516,
+        "low_max": 2.5307261999448833,
+        "residual_std": 0.06784148176889997,
+        "residual_max": 0.4409222768806509
+      }
+    }
+  },
+  "normalization": {
+    "mode": "quantile clip + zscore",
+    "q_low": null,
+    "q_high": null,
+    "target_mean": {
+      "vp": 2844.72998046875,
+      "vs": 1334.4268798828125,
+      "rho": 2.231858253479004
+    },
+    "target_std": {
+      "vp": 924.9699096679688,
+      "vs": 714.99951171875,
+      "rho": 0.17255164682865143
+    }
+  },
+  "splits": {
+    "train": {
+      "n": 12,
+      "first": [
+        109,
+        190,
+        354,
+        435,
+        598
+      ],
+      "last": [
+        925,
+        1088,
+        1170,
+        1251,
+        1333
+      ],
+      "sha256": "fabd0458d82596ac533ca6a188ad108dbe9681bd7a10e6b4d67993812ac7f0bc"
+    },
+    "val": {
+      "n": 5,
+      "first": [
+        27,
+        272,
+        517,
+        762,
+        1006
+      ],
+      "last": [
+        27,
+        272,
+        517,
+        762,
+        1006
+      ],
+      "sha256": "626b1b4a3628b5af4f428087cdc7e41fb61c12468cc9af7064d54e7b97da01c9"
+    },
+    "test": {
+      "n": 1361,
+      "first": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "last": [
+        1356,
+        1357,
+        1358,
+        1359,
+        1360
+      ],
+      "sha256": "1c8c59bcab28c7a50c9bc97b287aa95cc23199fd4e3823f2f17695342ef0b07d"
+    }
+  },
+  "acquisition": {
+    "angles_deg": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "n_angles": 6,
+    "shape": [
+      1220,
+      1361
+    ],
+    "dz_m": 2.5,
+    "dx_m": 12.5,
+    "wavelet": {
+      "kind": "ricker_depth",
+      "f0_hz": 20.0,
+      "dz_m": 2.5,
+      "half_width": 90,
+      "length": 181,
+      "oscillation_m": 57.5,
+      "wavelength_m": 115.0,
+      "f_eff_hz": 26.08695652173913,
+      "velocity_used": 3000.0,
+      "note": "父数据集按 z_step=2 抽稀，子波同步降采样"
+    }
+  }
+}

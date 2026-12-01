@@ -1,0 +1,47 @@
+{
+  "exp_name": "exp_s30",
+  "angles": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "sub_dataset": "marmousi2_sub",
+  "lowfreq_dataset": "marmousi2_lowf_s30",
+  "shape": [
+    1220,
+    1361
+  ],
+  "n_angles": 6,
+  "axis": "depth",
+  "dz": 2.5,
+  "dx": 12.5,
+  "wavelet": {
+    "kind": "ricker_depth",
+    "f0_hz": 20.0,
+    "dz_m": 2.5,
+    "half_width": 90,
+    "length": 181,
+    "oscillation_m": 57.5,
+    "wavelength_m": 115.0,
+    "f_eff_hz": 26.08695652173913,
+    "velocity_used": 3000.0,
+    "note": "父数据集按 z_step=2 抽稀，子波同步降采样"
+  },
+  "split": {
+    "n_train": 12,
+    "n_val": 5,
+    "n_test": 1361,
+    "mode": "uniform",
+    "seed": 0
+  },
+  "normalization": "quantile clip + zscore",
+  "files": {
+    "seismic": "seismic.npy",
+    "target": "target.npy",
+    "target_low": "target_low.npy",
+    "stats": "norm_stats.json"
+  }
+}

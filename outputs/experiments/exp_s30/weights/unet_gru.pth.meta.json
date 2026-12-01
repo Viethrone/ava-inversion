@@ -1,0 +1,31 @@
+{
+  "run": {
+    "method": "UNet-GRU",
+    "exp": "exp_s30",
+    "tag": null,
+    "seed": 0,
+    "epochs": 1000,
+    "cfg": {
+      "epochs": 1000,
+      "ckpt_every": 10,
+      "arch": {
+        "in_channels": 9
+      },
+      "lr": 0.001,
+      "weight_decay": 1e-05
+    },
+    "created": "2026-11-29T14:28:14",
+    "dataset": {
+      "fingerprint": "a26e3ed98d4576ce",
+      "dataset_family": "marmousi2",
+      "sub_dataset": "marmousi2_sub",
+      "lowfreq_dataset": "marmousi2_lowf_s30",
+      "lowfreq_sigma": 30.0,
+      "provenance_created": "2026-11-21T21:50:18"
+    }
+  },
+  "prior": {
+    "used": false,
+    "reason": "该方法不使用先验"
+  }
+}

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# 权重与断点：体积大，可按 README 重训再生
+*.pth
+*.ckpt
+
+# 训练产物（元数据 .meta.json / .prior.json 要保留，故不整目录忽略）
+outputs/**/figures/
+outputs/**/*.npz
+outputs/lab/
+
+# 临时文件
+*.log
+tmp/
+.DS_Store
