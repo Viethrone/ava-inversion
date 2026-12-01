@@ -30,11 +30,11 @@ data/exp_s100/
 | `make_subset` | `marmousi2/` | `marmousi2_sub/` | `--preset` |
 | `make_lowfreq` | `marmousi2_sub/` | `*_lowf_sNN/` | `--sigma` |
 | `prepare_experiment` | sub + lowfreq | `exp_*/` | `--n-train` `--n-val` |
-| `make_provenance` | `exp_*/` | `provenance.json` | 无（读数组算 sha256 与指纹） |
+| `make_provenance` | `exp_*/` | `provenance.json` | 无 |
 | `migrate_artifacts` | 旧 `outputs/weights`、`figures/inverse` | 按实验分目录的新布局 + 补 `.meta.json` | 无 |
 | `make_prior` | `exp_*/` | `prior_gmm.npz` | `--experts` `--shrinkage` `--min-var` |
 
-各层目录下的 `meta.json` 记录了生成配方与数组哈希，可据此确认磁盘数据与记录一致。
+各层目录下的 `meta.json` 记录了生成配方。
 
 ## 1. make_marmousi — 合成道集
 

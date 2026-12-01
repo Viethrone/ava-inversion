@@ -28,8 +28,7 @@
 | `prior_gmm.npz` | 井位 3 组分 GMM 先验 | `make_prior` |
 | `splits/` | 12 训练道 / 5 验证道 / 1361 测试道 | `prepare_experiment` |
 
-网格 1220 × 1361（dz = 2.5 m、dx = 12.5 m）。生成参数、数组 sha256 与划分哈希记录在
-`provenance.json`，可直接校验数据完整性。
+网格 1220 × 1361（dz = 2.5 m、dx = 12.5 m）。生成参数记录在 `provenance.json`。
 
 ## 未包含的数据
 

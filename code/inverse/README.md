@@ -82,14 +82,13 @@ python -m inverse.methods.tcn.run_train --exp exp_seam_s30 --seed 2024
 outputs/experiments/<exp>/
 ├── weights/
 │   ├── <method>.pth              权重
-│   ├── <method>.pth.meta.json    方法 / 轮数 / 种子 / 配置 / 数据集指纹 / 先验
+│   ├── <method>.pth.meta.json    方法 / 轮数 / 种子 / 配置 / 先验
 │   └── <method>.pth.prior.json   仅用地先验的方法：组分均值协方差、条件数、来源
 └── figures/<method>_{sections,traces,...}.png
 ```
 
-数据集侧还有 `data/<exp>/provenance.json`（数组 sha256、低频 sigma、划分 sha256、
-代码提交、`fingerprint`）。三者合起来能回答"这个权重是哪份数据、什么配置、
-哪个先验训练出来的"。
+数据集侧还有 `data/<exp>/provenance.json`（低频 sigma、代码提交等）。
+两者合起来能回答"这个权重是哪份数据、什么配置、哪个先验训练出来的"。
 
 旧布局 `outputs/weights/<method>_<exp>.pth` 仍可读（`resolve_weight` 回退），
 但新训练一律写新目录。

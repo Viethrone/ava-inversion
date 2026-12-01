@@ -84,7 +84,7 @@ python -m inverse.methods.deepens.run_plot --stride 1
 
 ## 实测
 
-Marmousi2 `exp_s30`（指纹 `a26e3ed98d4576ce`，低频 sigma=30），12 训练 / 5 验证 /
+Marmousi2 `exp_s30`（低频 sigma=30），12 训练 / 5 验证 /
 1361 测试道，`win15_center`。5 个 UNet-GRU 成员，种子 2024–2028，各 1000 轮
 （AdamW lr 1e-3、wd 1e-5、batch 2、井位 Smooth L1）：
 

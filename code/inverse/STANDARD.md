@@ -165,13 +165,12 @@ outputs/experiments/<exp>/
 唯一一条规则：已有权重默认不覆盖，训练时跳过写盘并提示；要替换加 ``--force``。
 ``--tag`` 给消融实验单独落盘，``--cfg`` 用 JSON 覆盖配置（三个入口共用同一份）。
 
-每个权重旁写 ``<权重>.meta.json``：方法、种子、轮数、配置、**数据集指纹与低频
-sigma**（取自 ``data/<exp>/provenance.json``）、以及实际生效的先验（逐组分均值、
-全协方差、相关系数、条件数）。
+每个权重旁写 ``<权重>.meta.json``：方法、种子、轮数、配置、低频 sigma（取自
+``data/<exp>/provenance.json``）、以及实际生效的先验（逐组分均值、全协方差、
+相关系数、条件数）。
 
-数据集溯源由 ``python -m preprocess.make_provenance --exp <exp>`` 生成，记录数组
-sha256、低频滤波参数、归一化统计、划分文件哈希与代码版本；``fingerprint`` 是把
-这些要素一起哈希得到的短串，对外引用实验时用它区分。
+数据集侧由 ``python -m preprocess.make_provenance --exp <exp>`` 生成
+``provenance.json``，记录低频滤波参数、归一化统计、划分与代码版本。
 
 ## 4. 评估协议（滑窗拼接）
 

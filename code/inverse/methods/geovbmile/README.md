@@ -145,7 +145,7 @@ python -m inverse.methods.geovbmile.run_train --exp exp_s30 --eval-only
 python -m inverse.methods.geovbmile.run_plot --stride 1
 ```
 
-权重旁写 `<权重>.meta.json`（方法/种子/轮数/配置/数据集指纹）与
+权重旁写 `<权重>.meta.json`（方法/种子/轮数/配置）与
 `<权重>.prior.json`（实际生效的 GMM 先验：组分均值、全协方差、条件数）。
 
 ## 8. 旧版与溯源

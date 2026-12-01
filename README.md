@@ -21,11 +21,10 @@ outputs/          权重元数据（权重本体不发布）
 
 `data/exp_s30/` 开箱可跑，无需预处理：六角度道集 `seismic.npy`（6, 1220, 1361）、
 真值 `target.npy`、σ=30 低频模型 `target_low.npy`（3 者均归一化）、井位 GMM 先验
-`prior_gmm.npz`、划分 12 / 5 / 1361 道。网格 dz = 2.5 m、dx = 12.5 m，子波 20 Hz
-深度域 Ricker。
+`prior_gmm.npz`、划分 12 / 5 / 1361 道。网格 dz = 2.5 m、dx = 12.5 m，子波 20 Hz 深度域 Ricker。
 
 `data/marmousi2_sub/` 是父数据集，含未裁剪原始振幅——解析法 BLI 必须用它。
-数组 sha256 记在 `provenance.json`。来源与引用见 [`data/ATTRIBUTION.md`](data/ATTRIBUTION.md)。
+来源与引用见 [`data/ATTRIBUTION.md`](data/ATTRIBUTION.md)。
 
 ## 安装
 
@@ -65,10 +64,10 @@ python -m inverse.methods.unet_gru.run_plot --exp exp_s30 --stride 1   # 出图
 
 ```
 outputs/experiments/<exp>/weights/<method>.pth            权重（不发布）
-outputs/experiments/<exp>/weights/<method>.pth.meta.json  方法/轮数/种子/配置/数据指纹
+outputs/experiments/<exp>/weights/<method>.pth.meta.json  方法/轮数/种子/配置
 ```
 
-`exp_s30` 的 16 个 `.meta.json` 已随仓发布，用于核对每个结果的配方。三条约定：
+`exp_s30` 的 16 个 `.meta.json` 已随仓发布。三条约定：
 
 1. 已有权重默认不覆盖，替换需 `--force`，或用 `--tag` 另存；
 2. 种子只保证初始化与数据顺序，GPU 卷积非逐位确定（漂移 ~1e-3），
