@@ -3,6 +3,11 @@
 Geo-VBMILE 的**确定性特例**。两者网络结构完全相同，差别只在输出取用与
 损失函数。
 
+## 引用与出处
+
+本仓作者自有工作：主方法 Geo-VBMILE 的确定性同构版本，无第三方代码。
+出处汇总见仓库根 [`THIRD_PARTY.md`](../../../../THIRD_PARTY.md)。
+
 ## 与 Geo-VBMILE 的关系
 
 | 项 | Geo-MILE | Geo-VBMILE |

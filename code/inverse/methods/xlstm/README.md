@@ -5,6 +5,12 @@
 
 **输入 `(N, 9, H, W)`，输出 `(N, 3, H, W)`，尺寸一致；参数量 24,870,075。**
 
+## 引用与出处
+
+按 *A pre-stack elastic parameter seismic inversion method based on xLSTM-Unet* 复现；
+xLSTM 单元算法出自 Beck et al., NeurIPS 2024。本实现为自行编写，未使用 xLSTM 官方
+（AGPL-3.0）代码。出处与许可汇总见仓库根 [`THIRD_PARTY.md`](../../../../THIRD_PARTY.md)。
+
 ## 网络结构
 
 ```text

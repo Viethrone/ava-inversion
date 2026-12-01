@@ -4,6 +4,16 @@
 
 **输入 `(N, 9, H, W)`，输出 `(N, 3, H, W)`，尺寸一致；参数量 218,319。**
 
+## 引用与出处
+
+本人既往工作：
+
+> Fu Z., Li Y. *GRU-Unet for pre-stack three-parameter inversion.* SEG Near-Surface
+> Geophysical Exploration and Geo-Disaster Prevention Technology Workshop, Chengdu,
+> China, 4–6 July 2025.（扩展摘要）
+
+出处汇总见仓库根 [`THIRD_PARTY.md`](../../../../THIRD_PARTY.md)。
+
 ## 网络结构
 
 ```text

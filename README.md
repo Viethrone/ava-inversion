@@ -144,7 +144,17 @@ python -m preprocess.prepare_experiment --exp exp_s30   # 归一化 + 划分
 
 ## 许可与引用
 
-代码以 [MIT](LICENSE) 发布。若某部分改写自其它项目（如 TCN 网络结构），其原始许可
-与论文引用一并保留在 [`THIRD_PARTY.md`](THIRD_PARTY.md)。数据为基于公开学术数据集（AGL Elastic Marmousi2）生成的
+代码以 [MIT](LICENSE) 发布。各部分代码与文献来源见
+[`THIRD_PARTY.md`](THIRD_PARTY.md)——其中 TCN 改写自 Mustafa & AlRegib 的 MIT 许可
+实现（原始许可已逐字保留），其余为论文复现或作者自有工作。
+
+引用本工作：
+
+> Fu Z., Li Y. *GRU-Unet for pre-stack three-parameter inversion.* SEG Near-Surface
+> Geophysical Exploration and Geo-Disaster Prevention Technology Workshop, Chengdu,
+> China, 4–6 July 2025.
+
+若使用了 `data/` 中的数据，请同时引用原始模型来源，见
+[`data/ATTRIBUTION.md`](data/ATTRIBUTION.md)。数据为基于公开学术数据集（AGL Elastic Marmousi2）生成的
 派生数据集，其来源与引用要求见 [`data/ATTRIBUTION.md`](data/ATTRIBUTION.md) ——
 **引用本研究时请同时引用原始模型来源**。
