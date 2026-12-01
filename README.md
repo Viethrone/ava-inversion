@@ -144,6 +144,7 @@ python -m preprocess.prepare_experiment --exp exp_s30   # 归一化 + 划分
 
 ## 许可与引用
 
-代码以 [MIT](LICENSE) 发布。数据为基于公开学术数据集（AGL Elastic Marmousi2）生成的
+代码以 [MIT](LICENSE) 发布。若某部分改写自其它项目（如 TCN 网络结构），其原始许可
+与论文引用一并保留在 [`THIRD_PARTY.md`](THIRD_PARTY.md)。数据为基于公开学术数据集（AGL Elastic Marmousi2）生成的
 派生数据集，其来源与引用要求见 [`data/ATTRIBUTION.md`](data/ATTRIBUTION.md) ——
 **引用本研究时请同时引用原始模型来源**。

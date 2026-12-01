@@ -43,6 +43,16 @@ dilation=(d, 1))`，`d = 2^i`。两层都做权重归一化；通道数变化时
 
 纵向长程依赖交给空洞卷积，局部横向连续性交给 3 宽核，两者正交。
 
+## 引用与出处
+
+网络结构改写自 Mustafa & AlRegib（SEG 2020）的公开实现，原实现为 MIT 许可
+（Copyright 2021 Ahmad Mustafa）。本仓的改动与完整许可原文见仓库根
+[`THIRD_PARTY.md`](../../../../THIRD_PARTY.md)。
+
+> Ahmad Mustafa, Ghassan AlRegib. *Joint learning for seismic inversion: An acoustic
+> impedance estimation case study.* SEG Technical Program Expanded Abstracts 2020,
+> pp. 1686–1690. doi:10.1190/segam2020-3428378.1
+
 ### 与参考实现的一处差异
 
 参考实现（Mustafa & AlRegib, SEG 2020）用 `width=7` 的窗口，输出头末端是
